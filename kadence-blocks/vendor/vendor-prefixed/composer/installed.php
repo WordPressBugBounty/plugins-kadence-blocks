@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'kadencewp/kadence-blocks',
-    'pretty_version' => '3.8.1',
-    'version' => '3.8.1.0',
-    'reference' => '736f7596602b9584426379020200fe933a401ecb',
+    'pretty_version' => '3.8.1.1',
+    'version' => '3.8.1.1',
+    'reference' => 'f5d6f73fa483924fbde23f14a0ba964def572c5f',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
@@ -376,9 +376,9 @@
     ),
     'symfony/http-client' => 
     array (
-      'pretty_version' => 'v5.4.49',
-      'version' => '5.4.49.0',
-      'reference' => 'd77d8e212cde7b5c4a64142bf431522f19487c28',
+      'pretty_version' => 'v5.4.54',
+      'version' => '5.4.54.0',
+      'reference' => '240dce305e7b4ca31eeaa65ac9f24e033e21aae7',
       'type' => 'library',
       'install_path' => __DIR__ . '/../symfony/http-client',
       'aliases' => 
@@ -400,9 +400,9 @@
     ),
     'symfony/http-foundation' => 
     array (
-      'pretty_version' => 'v5.4.50',
-      'version' => '5.4.50.0',
-      'reference' => '1a0706e8b8041046052ea2695eb8aeee04f97609',
+      'pretty_version' => 'v5.4.54',
+      'version' => '5.4.54.0',
+      'reference' => 'ec778b2a79fb1c571a23275a41865a17653b9138',
       'type' => 'library',
       'install_path' => __DIR__ . '/../symfony/http-foundation',
       'aliases' => 
