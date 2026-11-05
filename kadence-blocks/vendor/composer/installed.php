@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'kadencewp/kadence-blocks',
-        'pretty_version' => '3.8.1.1',
-        'version' => '3.8.1.1',
-        'reference' => 'f5d6f73fa483924fbde23f14a0ba964def572c5f',
+        'pretty_version' => '3.9.0',
+        'version' => '3.9.0.0',
+        'reference' => 'ebc90d48737c2dfbef5012573dee091a9d2a139f',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -47,9 +47,9 @@
             'dev_requirement' => false,
         ),
         'kadencewp/kadence-blocks' => array(
-            'pretty_version' => '3.8.1.1',
-            'version' => '3.8.1.1',
-            'reference' => 'f5d6f73fa483924fbde23f14a0ba964def572c5f',
+            'pretty_version' => '3.9.0',
+            'version' => '3.9.0.0',
+            'reference' => 'ebc90d48737c2dfbef5012573dee091a9d2a139f',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
