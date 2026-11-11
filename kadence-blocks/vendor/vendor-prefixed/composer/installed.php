@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'kadencewp/kadence-blocks',
-    'pretty_version' => '3.9.0',
-    'version' => '3.9.0.0',
-    'reference' => 'ebc90d48737c2dfbef5012573dee091a9d2a139f',
+    'pretty_version' => '3.9.1',
+    'version' => '3.9.1.0',
+    'reference' => 'a02e7103d81cc23426a008504192981d20f8e087',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 

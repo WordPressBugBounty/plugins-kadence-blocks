@@ -180,6 +180,7 @@ return array(
     'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Buttons\\Kadence_Button_Styles' => $baseDir . '/includes/resources/Design_Tokens/Theme_Buttons/Kadence_Button_Styles.php',
     'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Buttons\\Provider' => $baseDir . '/includes/resources/Design_Tokens/Theme_Buttons/Provider.php',
     'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Buttons\\Theme_Button_Styles_Overlay' => $baseDir . '/includes/resources/Design_Tokens/Theme_Buttons/Theme_Button_Styles_Overlay.php',
+    'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Complement_Color' => $baseDir . '/includes/resources/Design_Tokens/Theme_Style_Guide/Complement_Color.php',
     'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Contracts\\Style_Guide_Source' => $baseDir . '/includes/resources/Design_Tokens/Theme_Style_Guide/Contracts/Style_Guide_Source.php',
     'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Provider' => $baseDir . '/includes/resources/Design_Tokens/Theme_Style_Guide/Provider.php',
     'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Style_Guide_Mapper' => $baseDir . '/includes/resources/Design_Tokens/Theme_Style_Guide/Style_Guide_Mapper.php',

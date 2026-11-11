@@ -195,6 +195,7 @@ class ComposerStaticInit7b0c5cac4dbc9e963cca547860cd8e13
         'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Buttons\\Kadence_Button_Styles' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Buttons/Kadence_Button_Styles.php',
         'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Buttons\\Provider' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Buttons/Provider.php',
         'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Buttons\\Theme_Button_Styles_Overlay' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Buttons/Theme_Button_Styles_Overlay.php',
+        'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Complement_Color' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Style_Guide/Complement_Color.php',
         'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Contracts\\Style_Guide_Source' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Style_Guide/Contracts/Style_Guide_Source.php',
         'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Provider' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Style_Guide/Provider.php',
         'KadenceWP\\KadenceBlocks\\Design_Tokens\\Theme_Style_Guide\\Style_Guide_Mapper' => __DIR__ . '/../..' . '/includes/resources/Design_Tokens/Theme_Style_Guide/Style_Guide_Mapper.php',
