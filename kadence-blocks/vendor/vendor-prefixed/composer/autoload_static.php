@@ -4,7 +4,7 @@
 
 namespace KadenceWP\KadenceBlocks\Composer\Autoload;
 
-class ComposerStaticInit8c8efb313249f401d77dbb8c5d5dcf93
+class ComposerStaticInit0153303fe0011c3016f0bf347a4e1755
 {
     public static $files = array (
         'dfdcea4d84cc56c3d81598b2472a5a5d' => __DIR__ . '/..' . '/symfony/polyfill-php80/bootstrap.php',
@@ -1315,9 +1315,9 @@ class ComposerStaticInit8c8efb313249f401d77dbb8c5d5dcf93
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit8c8efb313249f401d77dbb8c5d5dcf93::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit8c8efb313249f401d77dbb8c5d5dcf93::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit8c8efb313249f401d77dbb8c5d5dcf93::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit0153303fe0011c3016f0bf347a4e1755::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit0153303fe0011c3016f0bf347a4e1755::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit0153303fe0011c3016f0bf347a4e1755::$classMap;
 
         }, null, ClassLoader::class);
     }
