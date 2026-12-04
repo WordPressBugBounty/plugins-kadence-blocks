@@ -243,6 +243,7 @@ class ComposerStaticInit7b0c5cac4dbc9e963cca547860cd8e13
         'KadenceWP\\KadenceBlocks\\Optimizer\\Image\\Traits\\Image_Key_Generator_Trait' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Image/Traits/Image_Key_Generator_Trait.php',
         'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Background_Lazy_Loader' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Lazy_Load/Background_Lazy_Loader.php',
         'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Element_Lazy_Loader' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Lazy_Load/Element_Lazy_Loader.php',
+        'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Lazy_Attribute_Sanitizer' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Lazy_Load/Lazy_Attribute_Sanitizer.php',
         'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Provider' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Lazy_Load/Provider.php',
         'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Sections\\Lazy_Render_Decider' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Lazy_Load/Sections/Lazy_Render_Decider.php',
         'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Slider_Lazy_Loader' => __DIR__ . '/../..' . '/includes/resources/Optimizer/Lazy_Load/Slider_Lazy_Loader.php',

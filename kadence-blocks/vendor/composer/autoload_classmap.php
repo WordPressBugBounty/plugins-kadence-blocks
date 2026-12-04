@@ -228,6 +228,7 @@ return array(
     'KadenceWP\\KadenceBlocks\\Optimizer\\Image\\Traits\\Image_Key_Generator_Trait' => $baseDir . '/includes/resources/Optimizer/Image/Traits/Image_Key_Generator_Trait.php',
     'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Background_Lazy_Loader' => $baseDir . '/includes/resources/Optimizer/Lazy_Load/Background_Lazy_Loader.php',
     'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Element_Lazy_Loader' => $baseDir . '/includes/resources/Optimizer/Lazy_Load/Element_Lazy_Loader.php',
+    'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Lazy_Attribute_Sanitizer' => $baseDir . '/includes/resources/Optimizer/Lazy_Load/Lazy_Attribute_Sanitizer.php',
     'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Provider' => $baseDir . '/includes/resources/Optimizer/Lazy_Load/Provider.php',
     'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Sections\\Lazy_Render_Decider' => $baseDir . '/includes/resources/Optimizer/Lazy_Load/Sections/Lazy_Render_Decider.php',
     'KadenceWP\\KadenceBlocks\\Optimizer\\Lazy_Load\\Slider_Lazy_Loader' => $baseDir . '/includes/resources/Optimizer/Lazy_Load/Slider_Lazy_Loader.php',
